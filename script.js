@@ -8,7 +8,7 @@ const products = [
   { id:'p3', name:'Unglazed Ceramic Bowls', category:'bowls', price:90, tag:'Stoneware',
     img: 'ceramic bowl.jpg',
     desc:'Deecp serving bowls left unglazed to show off the natural clay texture.' },
-  { id:'p4', name:'Decorative Table Planter', category:'planters', price:40, tag:'Terracotta',
+  { id:'p4', name:'Decorative Table Planter', category:'planters', price:250, tag:'Terracotta',
     img: 'planter.jpg',
     desc:'Classic terracotta planter with drainage, sized for indoor plants.' },
   { id:'p5', name:'Hand-painted Clay Bowl', category:'bowls', price:70, tag:'Hand-painted',
